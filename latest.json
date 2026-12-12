@@ -4,6 +4,6 @@
     "canal":  "beta",
     "fecha":  "2026-12-12",
     "url":  "https://github.com/TioOnlyH/Skeleton-Traductor/releases/download/v0.5.7/SkeletonTraductor_0.5.7_Portable.zip",
-    "sha256":  "8AEF2A1ADC470346FBDDE2825EB6D65A284BB97074358D348D6C2514796CB763",
-    "notas":  "Version 0.5.7: motores TyranoScript y Godot, textos externos genericos en Unity (TXT/CSV) y RPGM (JSON/CSV/TXT), mejoras en Wolf RPG y Naninovel, y migracion de actualizaciones al servidor oficial (only-hentai.net)."
+    "sha256":  "52A9ACF8F9E6E7977EBE385DF7562489E9956B283E12A230C9CA5944C3BFA073",
+    "notas":  "Version 0.5.7: motores TyranoScript y Godot, textos externos genericos en Unity (TXT/CSV) y RPGM (JSON/CSV/TXT), mejoras en Wolf RPG/Naninovel, licencias online gestionadas desde WordPress y actualizaciones desde servidor propio (only-hentai.net)."
 }
