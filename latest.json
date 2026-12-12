@@ -1,9 +1,9 @@
 {
-  "version": "0.5.6",
-  "minima": "0.5.6",
-  "canal": "beta",
-  "fecha": "2026-11-21",
-  "url": "https://github.com/TioOnlyH/Skeleton-Traductor/releases/download/v0.5.6/SkeletonTraductor_0.5.6_Portable.zip",
-  "sha256": "4A5D6C40194B93C6154A79584A95B8C1B12AAF517584195C6C0E1AA3A05D1346",
-  "notas": "Version 0.5.6: hilos de Google ajustables, Ctrl+G en traduccion manual, registros parciales de Ren'Py, imagenes de RPG Maker y fuentes CSV. BepInEx/Assembly siguen en evaluacion."
+    "version":  "0.5.7",
+    "minima":  "0.5.6",
+    "canal":  "beta",
+    "fecha":  "2026-12-12",
+    "url":  "https://github.com/TioOnlyH/Skeleton-Traductor/releases/download/v0.5.7/SkeletonTraductor_0.5.7_Portable.zip",
+    "sha256":  "8AEF2A1ADC470346FBDDE2825EB6D65A284BB97074358D348D6C2514796CB763",
+    "notas":  "Version 0.5.7: motores TyranoScript y Godot, textos externos genericos en Unity (TXT/CSV) y RPGM (JSON/CSV/TXT), mejoras en Wolf RPG y Naninovel, y migracion de actualizaciones al servidor oficial (only-hentai.net)."
 }
